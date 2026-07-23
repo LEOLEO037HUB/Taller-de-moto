@@ -1,0 +1,1 @@
+Leo GP Taller." Sistema de gestión para taller de motos. El objetivo es crear una aplicación para administrar el taller de manera simple y organizada. Con funciones como gestión de clientes, gestión de motos, turnos, órdenes de trabajo, presupuestos, historial de reparaciones, caja e ingresos, control de repuestos, recordatorios de service y notificaciones por WhatsApp
